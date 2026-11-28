@@ -1,0 +1,26 @@
+name: Build Geode Mod
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Build
+        id: build
+        uses: geode-sdk/build-geode-mod@main
+        with:
+          sdk: given
+
+      - name: Upload Geode
+        uses: actions/upload-artifact@v4
+        with:
+          name: HidePauseButtons
+          path: ${{ steps.build.outputs.build-output }}/*.geode
