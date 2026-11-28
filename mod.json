@@ -1,0 +1,14 @@
+{
+  "geode": "v5.11.2",
+  "gd": {
+    "win": "2.2081"
+  },
+  "id": "local.hide-pause-buttons",
+  "name": "Hide Pause Buttons",
+  "version": "v1.0.0",
+  "developer": "Local",
+  "description": "Hides Input Buffer buttons from the pause menu.",
+  "dependencies": {
+    "geode.node-ids": ">=v1.23.3"
+  }
+}
